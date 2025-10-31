@@ -1,0 +1,130 @@
+
+:root{
+  --red:#FF5F5F;
+  --ink:#32323C;
+  --muted:#5A5A64;
+  --soft:#F5F5FF;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:'Lato', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background:#eaeaea;          
+  display:flex;
+  align-items:flex-start;
+  justify-content:center;
+  padding:16px;
+}
+
+
+.screen{
+  position:relative;
+  width:375px;
+  height:812px;
+  background:#FFFFFF;
+  border-radius:24px;
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+}
+
+
+.hero{
+  margin-top:114px;          
+  height:250px;
+  background:url("people_dating.webp") center / contain no-repeat;
+  width:100%;
+}
+
+/* --- CTA кнопка --- */
+.cta{
+  display:flex;
+  justify-content:center;
+  margin-top:41px;            
+}
+.cta__btn{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:10px;
+  width:229px;
+  height:50px;
+  background:var(--red);
+  color:#fff;
+  border:none;
+  border-radius:5px;
+  letter-spacing:.05em;
+  font-weight:700;
+  font-size:20px;
+  line-height:24px;
+  cursor:pointer;
+}
+
+
+.desc{
+  display:flex;
+  justify-content:center;
+  margin-top:41px;           
+  padding:0 50px;
+}
+.desc p{
+  width:275px;
+  height:84px;                
+  margin:0;
+  text-align:center;
+  color:var(--muted);
+  font-weight:400;
+  font-size:10px;
+  line-height:14px;
+}
+
+
+.bottom{
+  margin-top:auto;            
+  height:70px;                
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 16px 0 16px;
+}
+
+.btn{
+  width:70px;
+  height:30px;
+  border-radius:5px;
+  font-size:12px;
+  line-height:14px;
+  letter-spacing:.1em;
+  font-weight:600;
+  cursor:pointer;
+}
+.btn--skip{
+  background:var(--soft);
+  color:var(--ink);
+  border:none;
+}
+.btn--next{
+  background:var(--red);
+  color:#fff;
+  border:none;
+}
+
+
+.dots{
+  display:flex;
+  align-items:center;
+  gap:20px;                    
+}
+.dot{
+  width:10px;
+  height:10px;
+  background:var(--soft);
+  border-radius:1px;
+  display:inline-block;
+}
+.dot--active{ background:var(--red); }
+
+button{outline:none}
+button::-moz-focus-inner{border:0}
